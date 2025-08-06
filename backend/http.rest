@@ -1,0 +1,72 @@
+POST http://localhost:5000/auth/register
+Content-Type: application/json
+
+{
+  "username": "boyka",
+"password":"12345",
+  "role": "",
+  "email": "boyka@gmail.com"
+}
+###
+POST http://localhost:3000/auth/login
+Content-Type: application/json
+
+{
+  "username": "Toyka",
+"password":"6789",
+  "role": "admin",
+  "email": "Toyka@gmail.com"
+}
+###
+PUT http://localhost:3000/users/35
+Content-Type: application/json
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOjM1LCJyb2xlIjoidXNlciIsImlhdCI6MTc1MTQ1NTcwOSwiZXhwIjoxNzUxNDU5MzA5fQ.WsJt6W19BahcfYxwfP5NtwbevpwzMST-ChxlVf684Tc
+
+{
+  "username": "Sesha",
+  "email": "Sesha@.com",
+  "role": "user"
+}
+###
+POST http://localhost:3000/categories
+Content-Type: application/json
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOjM2LCJyb2xlIjoiYWRtaW4iLCJpYXQiOjE3NTE1MjUzODYsImV4cCI6MTc1MTUyODk4Nn0.QzLI-gfy8nfRkRYh2BzGmZQy0O1xa8OG-ILSkz7tkQA
+
+{
+  "name": "Products"
+}
+###
+PUT http://localhost:3000/categories/2
+Content-Type: application/json
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOjM2LCJyb2xlIjoiYWRtaW4iLCJpYXQiOjE3NTE0NTg0ODksImV4cCI6MTc1MTQ2MjA4OX0._GfwQxqbADXUixwimUOZJ4O3vYLylmAURse37LFUhvs
+
+{
+  "name": "Home Appliances"
+}
+###
+DELETE http://localhost:3000/categories/2
+Authorization:Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOjM2LCJyb2xlIjoiYWRtaW4iLCJpYXQiOjE3NTE0NTg0ODksImV4cCI6MTc1MTQ2MjA4OX0._GfwQxqbADXUixwimUOZJ4O3vYLylmAURse37LFUhvs
+###
+POST http://localhost:3000/products/
+Content-Type: application/json
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOjM2LCJyb2xlIjoiYWRtaW4iLCJpYXQiOjE3NTE1MjUzODYsImV4cCI6MTc1MTUyODk4Nn0.QzLI-gfy8nfRkRYh2BzGmZQy0O1xa8OG-ILSkz7tkQA
+
+{
+  "name": "ephone",
+  "description": "Latest model with advanced features",
+  "price": 699.99,
+  "category_id": 4,
+  "stock": 50,
+  "main_image": "http://localhost:3000/uploads/smartphone.jpg"
+}
+###
+POST http://localhost:3000/images
+Content-Type: application/json
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOjM2LCJyb2xlIjoiYWRtaW4iLCJpYXQiOjE3NTE1Mjk0OTcsImV4cCI6MTc1MTUzMzA5N30.i3uBKeDTkwJ4P7mVeq_sZYWxB9oQy79W-UrGnHzw_4k
+
+{
+  "product_id":18,
+  "img_path":"urhuhnccvtutungnv.jpg"
+}
+###
+GET http://localhost:3000/products
